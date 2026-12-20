@@ -1,0 +1,22 @@
+# Qingsong Global Business Services (ACOS Staging Template — Not Published)
+
+> Note: `llms.txt` is an optional machine-readable navigation helper. It is not a search ranking guarantee. Replace `https://qingsong0218.github.io/acos-site` only after Founder approves public release.
+
+## Overview
+
+Qingsong Global Business Services provides two English-first commercial service lines for international ecommerce sellers, small businesses, and their authorized AI procurement agents:
+
+1. **China Sourcing Studio**: 1688 supplier discovery (CS001), three-supplier RFQ comparison (CS002), documentary supplier background review (CS003), China supply chain research (CS004), and authorized sourcing coordination (CS005).
+2. **AI Film Studio**: 15-second AI product video (AV001), 30-second AI advertisement (AV002), 60-second brand video (AV003), AI brand microfilm (AV004), and ecommerce video content packages (AV005).
+
+## Machine-Readable Endpoints (Available Only After Approved Release)
+
+- Identity: `https://qingsong0218.github.io/acos-site/identity.json`
+- Service Catalog: `https://qingsong0218.github.io/acos-site/services.json`
+- Capabilities: `https://qingsong0218.github.io/acos-site/capabilities.json`
+
+## Commercial Boundaries
+
+- All pricing is quote-only subject to human Founder approval.
+- All deliverables require verified buyer scope and explicit authorization before work starts.
+- No fabricated case studies, reviews, or unverified certifications are claimed.

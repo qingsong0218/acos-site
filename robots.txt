@@ -1,0 +1,15 @@
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: *
+Allow: /
+Disallow: /api/internal/
+Disallow: /var/
+
+Sitemap: https://qingsong0218.github.io/acos-site/sitemap.xml

@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0",
+  "provider_id": "qingsong",
+  "status": "approved_public",
+  "publication_approved": true,
+  "service_count": 10,
+  "services": [
+    {
+      "id": "CS001",
+      "business": "China Sourcing",
+      "name": "1688 Supplier Discovery",
+      "description": "Identify potential suppliers on 1688 or official sources.",
+      "required_inputs": "Product specifications, target quantity, destination",
+      "deliverables": "Supplier shortlist with source links, access date and stated seller details",
+      "exclusions": "No guarantee of factory status, quotation or stock; no purchasing.",
+      "delivery_estimate": "1–3 business days",
+      "delivery_estimate_status": "estimated_subject_to_quote",
+      "pricing": {
+        "currency": "USD",
+        "amount": null,
+        "status": "quote_required_not_offered"
+      },
+      "supported_languages": [
+        "English",
+        "Chinese"
+      ],
+      "requires_human_approval": true,
+      "availability": "quote_inquiry_only"
+    },
+    {
+      "id": "CS002",
+      "business": "China Sourcing",
+      "name": "Three-Supplier RFQ Comparison",
+      "description": "Compare three relevant suppliers when available.",
+      "required_inputs": "Specification, quantity, destination, required certificates",
+      "deliverables": "Comparison of available price, MOQ, lead time, terms and unanswered questions",
+      "exclusions": "Written quotes depend on supplier response; no binding purchase.",
+      "delivery_estimate": "3–5 business days",
+      "delivery_estimate_status": "estimated_subject_to_quote",
+      "pricing": {
+        "currency": "USD",
+        "amount": null,
+        "status": "quote_required_not_offered"
+      },
+      "supported_languages": [
+        "English",
+        "Chinese"
+      ],
+      "requires_human_approval": true,
+      "availability": "quote_inquiry_only"
+    },
+    {
+      "id": "CS003",
+      "business": "China Sourcing",
+      "name": "Supplier Background Review",
+      "description": "Perform documentary supplier risk research.",
+      "required_inputs": "Company name, website or listing, registered name if known",
+      "deliverables": "Source-linked findings, inconsistencies and recommended verification steps",
+      "exclusions": "Desk research only; not a legal audit or on-site inspection.",
+      "delivery_estimate": "2–5 business days",
+      "delivery_estimate_status": "estimated_subject_to_quote",
+      "pricing": {
+        "currency": "USD",
+        "amount": null,
+        "status": "quote_required_not_offered"
+      },
+      "supported_languages": [
+        "English",
+        "Chinese"
+      ],
+      "requires_human_approval": true,
+      "availability": "quote_inquiry_only"
+    },
+    {
+      "id": "CS004",
+      "business": "China Sourcing",
+      "name": "China Supply Chain Research",
+      "description": "Research a product category and manufacturing regions.",
+      "required_inputs": "Product brief, market, quantity and sourcing goals",
+      "deliverables": "Candidate regions, supplier landscape, sourcing risks and next actions",
+      "exclusions": "No guarantee of completeness or compliance certification.",
+      "delivery_estimate": "3–7 business days",
+      "delivery_estimate_status": "estimated_subject_to_quote",
+      "pricing": {
+        "currency": "USD",
+        "amount": null,
+        "status": "quote_required_not_offered"
+      },
+      "supported_languages": [
+        "English",
+        "Chinese"
+      ],
+      "requires_human_approval": true,
+      "availability": "quote_inquiry_only"
+    },
+    {
+      "id": "CS005",
+      "business": "China Sourcing",
+      "name": "Sourcing Coordination",
+      "description": "Coordinate an approved sourcing workflow.",
+      "required_inputs": "Scope, buyer authority, budget and logistics requirements",
+      "deliverables": "Agreed sourcing plan, communication record and milestone reports",
+      "exclusions": "No funds handling, purchase, inspection booking or contract without authorization.",
+      "delivery_estimate": "Custom",
+      "delivery_estimate_status": "estimated_subject_to_quote",
+      "pricing": {
+        "currency": "USD",
+        "amount": null,
+        "status": "quote_required_not_offered"
+      },
+      "supported_languages": [
+        "English",
+        "Chinese"
+      ],
+      "requires_human_approval": true,
+      "availability": "quote_inquiry_only"
+    },
+    {
+      "id": "AV001",
+      "business": "AI Film Studio",
+      "name": "15-second AI Product Video",
+      "description": "Create a short product concept advertisement.",
+      "required_inputs": "Product assets, audience, format and usage rights",
+      "deliverables": "One agreed-format video and specified revision round subject to quote",
+      "exclusions": "No guarantees about platform results or perfect product fidelity.",
+      "delivery_estimate": "2–4 business days",
+      "delivery_estimate_status": "estimated_subject_to_quote",
+      "pricing": {
+        "currency": "USD",
+        "amount": null,
+        "status": "quote_required_not_offered"
+      },
+      "supported_languages": [
+        "English",
+        "Chinese"
+      ],
+      "requires_human_approval": true,
+      "availability": "quote_inquiry_only"
+    },
+    {
+      "id": "AV002",
+      "business": "AI Film Studio",
+      "name": "30-second AI Advertisement",
+      "description": "Produce a short ad with narrative and product positioning.",
+      "required_inputs": "Brief, brand guide, assets, rights and CTA",
+      "deliverables": "Approved script, storyboard and final video under agreed scope",
+      "exclusions": "No guaranteed conversions; rights and tool availability must be confirmed.",
+      "delivery_estimate": "3–5 business days",
+      "delivery_estimate_status": "estimated_subject_to_quote",
+      "pricing": {
+        "currency": "USD",
+        "amount": null,
+        "status": "quote_required_not_offered"
+      },
+      "supported_languages": [
+        "English",
+        "Chinese"
+      ],
+      "requires_human_approval": true,
+      "availability": "quote_inquiry_only"
+    },
+    {
+      "id": "AV003",
+      "business": "AI Film Studio",
+      "name": "60-second Brand Video",
+      "description": "Create a longer brand-led commercial.",
+      "required_inputs": "Brand story, references, assets, audience and rights",
+      "deliverables": "Script, shot plan, edit and final video under agreed scope",
+      "exclusions": "No unauthorized likeness, voice, music or trademarks.",
+      "delivery_estimate": "5–10 business days",
+      "delivery_estimate_status": "estimated_subject_to_quote",
+      "pricing": {
+        "currency": "USD",
+        "amount": null,
+        "status": "quote_required_not_offered"
+      },
+      "supported_languages": [
+        "English",
+        "Chinese"
+      ],
+      "requires_human_approval": true,
+      "availability": "quote_inquiry_only"
+    },
+    {
+      "id": "AV004",
+      "business": "AI Film Studio",
+      "name": "AI Brand Microfilm",
+      "description": "Develop a narrative-driven AI microfilm.",
+      "required_inputs": "Story intent, audience, desired length, rights and budget",
+      "deliverables": "Treatment, storyboard, continuity plan and final agreed deliverables",
+      "exclusions": "Character continuity and revisions subject to feasible production scope.",
+      "delivery_estimate": "Custom",
+      "delivery_estimate_status": "estimated_subject_to_quote",
+      "pricing": {
+        "currency": "USD",
+        "amount": null,
+        "status": "quote_required_not_offered"
+      },
+      "supported_languages": [
+        "English",
+        "Chinese"
+      ],
+      "requires_human_approval": true,
+      "availability": "quote_inquiry_only"
+    },
+    {
+      "id": "AV005",
+      "business": "AI Film Studio",
+      "name": "Ecommerce Video Content Package",
+      "description": "Plan and produce a coordinated video package.",
+      "required_inputs": "SKU list, platform, rights, formats and creative targets",
+      "deliverables": "Approved creative brief, asset list and agreed video outputs",
+      "exclusions": "No bulk production before scope and cost approval.",
+      "delivery_estimate": "Custom",
+      "delivery_estimate_status": "estimated_subject_to_quote",
+      "pricing": {
+        "currency": "USD",
+        "amount": null,
+        "status": "quote_required_not_offered"
+      },
+      "supported_languages": [
+        "English",
+        "Chinese"
+      ],
+      "requires_human_approval": true,
+      "availability": "quote_inquiry_only"
+    }
+  ]
+}

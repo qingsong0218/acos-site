@@ -1,0 +1,132 @@
+{
+  "protocolVersion": "0.2-draft",
+  "name": "Qingsong Global Business Services — ACOS Agent Gateway",
+  "description": "Isolated commercial intake agent for China Sourcing Studio and AI Film Studio. Quote-only; human Founder approval required before commitments.",
+  "url": null,
+  "status": "approved_public",
+  "provider": {
+    "organization": "Qingsong Global Business Services",
+    "provider_id": "qingsong"
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": true,
+    "acceptsQuoteInquiries": true,
+    "autonomousPaymentOrContract": false
+  },
+  "authentication": {
+    "schemes": [
+      "scoped_status_token_bearer"
+    ],
+    "note": "Read-only catalog discovery; scoped per-order token required for status checks."
+  },
+  "defaultInputModes": [
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "application/json"
+  ],
+  "skills": [
+    {
+      "id": "CS001",
+      "name": "1688 Supplier Discovery",
+      "description": "Identify potential suppliers on 1688 or official sources.",
+      "tags": [
+        "china-sourcing",
+        "quote-only",
+        "human-approval-required"
+      ]
+    },
+    {
+      "id": "CS002",
+      "name": "Three-Supplier RFQ Comparison",
+      "description": "Compare three relevant suppliers when available.",
+      "tags": [
+        "china-sourcing",
+        "quote-only",
+        "human-approval-required"
+      ]
+    },
+    {
+      "id": "CS003",
+      "name": "Supplier Background Review",
+      "description": "Perform documentary supplier risk research.",
+      "tags": [
+        "china-sourcing",
+        "quote-only",
+        "human-approval-required"
+      ]
+    },
+    {
+      "id": "CS004",
+      "name": "China Supply Chain Research",
+      "description": "Research a product category and manufacturing regions.",
+      "tags": [
+        "china-sourcing",
+        "quote-only",
+        "human-approval-required"
+      ]
+    },
+    {
+      "id": "CS005",
+      "name": "Sourcing Coordination",
+      "description": "Coordinate an approved sourcing workflow.",
+      "tags": [
+        "china-sourcing",
+        "quote-only",
+        "human-approval-required"
+      ]
+    },
+    {
+      "id": "AV001",
+      "name": "15-second AI Product Video",
+      "description": "Create a short product concept advertisement.",
+      "tags": [
+        "ai-film-studio",
+        "quote-only",
+        "human-approval-required"
+      ]
+    },
+    {
+      "id": "AV002",
+      "name": "30-second AI Advertisement",
+      "description": "Produce a short ad with narrative and product positioning.",
+      "tags": [
+        "ai-film-studio",
+        "quote-only",
+        "human-approval-required"
+      ]
+    },
+    {
+      "id": "AV003",
+      "name": "60-second Brand Video",
+      "description": "Create a longer brand-led commercial.",
+      "tags": [
+        "ai-film-studio",
+        "quote-only",
+        "human-approval-required"
+      ]
+    },
+    {
+      "id": "AV004",
+      "name": "AI Brand Microfilm",
+      "description": "Develop a narrative-driven AI microfilm.",
+      "tags": [
+        "ai-film-studio",
+        "quote-only",
+        "human-approval-required"
+      ]
+    },
+    {
+      "id": "AV005",
+      "name": "Ecommerce Video Content Package",
+      "description": "Plan and produce a coordinated video package.",
+      "tags": [
+        "ai-film-studio",
+        "quote-only",
+        "human-approval-required"
+      ]
+    }
+  ]
+}

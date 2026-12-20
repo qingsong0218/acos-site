@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "provider_id": "qingsong",
+  "display_name": "Qingsong",
+  "brand_name": "Qingsong Global Business Services",
+  "brand_status": "approved_public",
+  "businesses": [
+    {
+      "id": "china-sourcing",
+      "name": "China Sourcing",
+      "studio_label": "China Sourcing Studio",
+      "positioning": "China sourcing research and procurement coordination for international small businesses and ecommerce sellers."
+    },
+    {
+      "id": "ai-film-studio",
+      "name": "AI Film Studio",
+      "studio_label": "AI Film Studio",
+      "positioning": "AI-assisted product advertising, ecommerce video and narrative microfilm production."
+    }
+  ],
+  "languages": [
+    "en",
+    "zh"
+  ],
+  "target_market": "English-speaking international buyers and authorized AI procurement agents",
+  "contact": {
+    "public_email": null,
+    "public_url": null,
+    "status": "approved"
+  },
+  "legal_entity": null,
+  "verified_credentials_count": 0,
+  "verified_case_studies_count": 0,
+  "publication_approved": true
+}

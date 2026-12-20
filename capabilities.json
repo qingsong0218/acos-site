@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "system": "ACOS",
+  "version": "1.0.0",
+  "provider_id": "qingsong",
+  "mode": "public_live",
+  "publication_approved": true,
+  "business_units": [
+    "china-sourcing",
+    "ai-film-studio"
+  ],
+  "service_ids": [
+    "CS001",
+    "CS002",
+    "CS003",
+    "CS004",
+    "CS005",
+    "AV001",
+    "AV002",
+    "AV003",
+    "AV004",
+    "AV005"
+  ],
+  "knowledge_guides_count": 10,
+  "verified_evidence_counts": {
+    "credentials": 0,
+    "portfolio": 0,
+    "case_studies": 0,
+    "customer_reviews": 0,
+    "delivery_samples": 0
+  },
+  "protocols": {
+    "static_catalog": {
+      "status": "public_release_bundle_ready",
+      "files": [
+        "identity.json",
+        "services.json",
+        "capabilities.json"
+      ]
+    },
+    "http_api": {
+      "status": "localhost_isolated_only",
+      "endpoints": [
+        "GET /api/v1/services",
+        "GET /api/v1/capabilities",
+        "GET /api/v1/availability",
+        "POST /api/v1/inquiries",
+        "POST /api/v1/quote-requests",
+        "GET /api/v1/orders/{order_id}/status"
+      ]
+    },
+    "mcp_servers": {
+      "status": "isolated_local_stdio_only",
+      "servers": [
+        "china-sourcing-mcp",
+        "ai-film-studio-mcp"
+      ],
+      "internal_lcos_bridge": false
+    },
+    "a2a": {
+      "status": "draft_agent_card_only",
+      "human_approval_required": true
+    }
+  },
+  "commercial_rules": {
+    "pricing_model": "quote_only_founder_approval_required",
+    "automated_checkout": false,
+    "external_inputs_trusted": false
+  }
+}
