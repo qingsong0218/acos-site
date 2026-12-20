@@ -2,7 +2,7 @@
   "protocolVersion": "0.2-draft",
   "name": "Qingsong Global Business Services — ACOS Agent Gateway",
   "description": "Isolated commercial intake agent for China Sourcing Studio and AI Film Studio. Quote-only; human Founder approval required before commitments.",
-  "url": null,
+  "url": "https://qingsong0218.github.io/acos-site/",
   "status": "approved_public",
   "provider": {
     "organization": "Qingsong Global Business Services",
