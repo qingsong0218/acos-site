@@ -1,22 +1,42 @@
-# Qingsong Global Business Services (ACOS Staging Template — Not Published)
+# Qingsong Global Business Services — ACOS Public Catalog
 
-> Note: `llms.txt` is an optional machine-readable navigation helper. It is not a search ranking guarantee. Replace `https://qingsong0218.github.io/acos-site` only after Founder approves public release.
+> English-first China sourcing and AI-assisted video production services for international ecommerce sellers, small businesses, and their authorized AI procurement agents. All pricing is quote-only subject to human Founder approval.
 
-## Overview
+## Business Units
 
-Qingsong Global Business Services provides two English-first commercial service lines for international ecommerce sellers, small businesses, and their authorized AI procurement agents:
+1. **China Sourcing Studio**: 1688 supplier discovery (`CS001`), three-supplier RFQ comparison (`CS002`), documentary supplier background review (`CS003`), China supply chain research (`CS004`), and authorized sourcing coordination (`CS005`).
+2. **AI Film Studio**: 15-second AI product video (`AV001`), 30-second AI advertisement (`AV002`), 60-second brand video (`AV003`), AI brand microfilm (`AV004`), and ecommerce video content packages (`AV005`).
 
-1. **China Sourcing Studio**: 1688 supplier discovery (CS001), three-supplier RFQ comparison (CS002), documentary supplier background review (CS003), China supply chain research (CS004), and authorized sourcing coordination (CS005).
-2. **AI Film Studio**: 15-second AI product video (AV001), 30-second AI advertisement (AV002), 60-second brand video (AV003), AI brand microfilm (AV004), and ecommerce video content packages (AV005).
+## Core Pages & Machine-Readable Endpoints
 
-## Machine-Readable Endpoints (Available Only After Approved Release)
+- Home: https://qingsong0218.github.io/acos-site/
+- China Sourcing: https://qingsong0218.github.io/acos-site/china-sourcing.html
+- AI Film Studio: https://qingsong0218.github.io/acos-site/ai-film-studio.html
+- Knowledge Library: https://qingsong0218.github.io/acos-site/knowledge.html
+- Evidence & Portfolio Status: https://qingsong0218.github.io/acos-site/portfolio.html
+- Project Brief & Contact: https://qingsong0218.github.io/acos-site/contact.html
+- Privacy Policy: https://qingsong0218.github.io/acos-site/privacy.html
+- Identity JSON: https://qingsong0218.github.io/acos-site/identity.json
+- Service Catalog JSON: https://qingsong0218.github.io/acos-site/services.json
+- Capabilities JSON: https://qingsong0218.github.io/acos-site/capabilities.json
+- A2A Agent Card JSON: https://qingsong0218.github.io/acos-site/agent-card.json
+- Sitemap XML: https://qingsong0218.github.io/acos-site/sitemap.xml
 
-- Identity: `https://qingsong0218.github.io/acos-site/identity.json`
-- Service Catalog: `https://qingsong0218.github.io/acos-site/services.json`
-- Capabilities: `https://qingsong0218.github.io/acos-site/capabilities.json`
+## Published English Knowledge Guides
 
-## Commercial Boundaries
+- China Sourcing Guide for Small International Buyers (CS001, CS002, CS004): https://qingsong0218.github.io/acos-site/knowledge/china-sourcing/china-sourcing-guide.html | Markdown: https://qingsong0218.github.io/acos-site/knowledge/china-sourcing/china-sourcing-guide.md
+- China Factory Verification Checklist (Desk Research vs. On-Site Audit) (CS003): https://qingsong0218.github.io/acos-site/knowledge/china-sourcing/factory-verification-guide.html | Markdown: https://qingsong0218.github.io/acos-site/knowledge/china-sourcing/factory-verification-guide.md
+- How to Evaluate 1688 Suppliers Without Speaking Chinese (CS001, CS005): https://qingsong0218.github.io/acos-site/knowledge/china-sourcing/1688-purchasing-guide.html | Markdown: https://qingsong0218.github.io/acos-site/knowledge/china-sourcing/1688-purchasing-guide.md
+- MOQ Negotiation Playbook for Ecommerce & Small-Batch Orders (CS002, CS005): https://qingsong0218.github.io/acos-site/knowledge/china-sourcing/moq-negotiation-guide.html | Markdown: https://qingsong0218.github.io/acos-site/knowledge/china-sourcing/moq-negotiation-guide.md
+- Standardized Three-Supplier RFQ Comparison Template (CS002): https://qingsong0218.github.io/acos-site/knowledge/china-sourcing/supplier-comparison-template.html | Markdown: https://qingsong0218.github.io/acos-site/knowledge/china-sourcing/supplier-comparison-template.md
+- AI Commercial Video Production Workflow for Brands & Ecommerce (AV001, AV002, AV003, AV004): https://qingsong0218.github.io/acos-site/knowledge/ai-film/ai-video-production-guide.html | Markdown: https://qingsong0218.github.io/acos-site/knowledge/ai-film/ai-video-production-guide.md
+- Character & Product Continuity Controls in AI Microfilms (AV003, AV004): https://qingsong0218.github.io/acos-site/knowledge/ai-film/ai-character-continuity-guide.html | Markdown: https://qingsong0218.github.io/acos-site/knowledge/ai-film/ai-character-continuity-guide.md
+- Machine-Readable AI Product Ad Brief Template (AV001, AV002): https://qingsong0218.github.io/acos-site/knowledge/ai-film/ai-product-ad-brief-template.html | Markdown: https://qingsong0218.github.io/acos-site/knowledge/ai-film/ai-product-ad-brief-template.md
+- Shot-by-Shot Storyboard Template for AI Commercials (AV002, AV003, AV004): https://qingsong0218.github.io/acos-site/knowledge/ai-film/ai-storyboard-template.html | Markdown: https://qingsong0218.github.io/acos-site/knowledge/ai-film/ai-storyboard-template.md
+- Planning an Ecommerce Multi-SKU AI Video Package (AV001, AV005): https://qingsong0218.github.io/acos-site/knowledge/ai-film/ai-video-for-ecommerce-guide.html | Markdown: https://qingsong0218.github.io/acos-site/knowledge/ai-film/ai-video-for-ecommerce-guide.md
 
-- All pricing is quote-only subject to human Founder approval.
-- All deliverables require verified buyer scope and explicit authorization before work starts.
-- No fabricated case studies, reviews, or unverified certifications are claimed.
+## Commercial Boundaries & Contact
+
+- Public commercial contact: `qingsongverse@gmail.com`
+- All pricing is quote-only and requires explicit human Founder approval before commitment.
+- No automated checkout, binding agent-signed orders, or fabricated case studies/reviews/credentials.

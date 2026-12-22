@@ -31,7 +31,7 @@
   },
   "protocols": {
     "static_catalog": {
-      "status": "public_release_bundle_ready",
+      "status": "public_live_github_pages",
       "files": [
         "identity.json",
         "services.json",

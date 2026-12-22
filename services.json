@@ -18,7 +18,7 @@
       "pricing": {
         "currency": "USD",
         "amount": null,
-        "status": "quote_required_not_offered"
+        "status": "quote_required_open_for_inquiry"
       },
       "supported_languages": [
         "English",
@@ -40,7 +40,7 @@
       "pricing": {
         "currency": "USD",
         "amount": null,
-        "status": "quote_required_not_offered"
+        "status": "quote_required_open_for_inquiry"
       },
       "supported_languages": [
         "English",
@@ -62,7 +62,7 @@
       "pricing": {
         "currency": "USD",
         "amount": null,
-        "status": "quote_required_not_offered"
+        "status": "quote_required_open_for_inquiry"
       },
       "supported_languages": [
         "English",
@@ -84,7 +84,7 @@
       "pricing": {
         "currency": "USD",
         "amount": null,
-        "status": "quote_required_not_offered"
+        "status": "quote_required_open_for_inquiry"
       },
       "supported_languages": [
         "English",
@@ -106,7 +106,7 @@
       "pricing": {
         "currency": "USD",
         "amount": null,
-        "status": "quote_required_not_offered"
+        "status": "quote_required_open_for_inquiry"
       },
       "supported_languages": [
         "English",
@@ -128,7 +128,7 @@
       "pricing": {
         "currency": "USD",
         "amount": null,
-        "status": "quote_required_not_offered"
+        "status": "quote_required_open_for_inquiry"
       },
       "supported_languages": [
         "English",
@@ -150,7 +150,7 @@
       "pricing": {
         "currency": "USD",
         "amount": null,
-        "status": "quote_required_not_offered"
+        "status": "quote_required_open_for_inquiry"
       },
       "supported_languages": [
         "English",
@@ -172,7 +172,7 @@
       "pricing": {
         "currency": "USD",
         "amount": null,
-        "status": "quote_required_not_offered"
+        "status": "quote_required_open_for_inquiry"
       },
       "supported_languages": [
         "English",
@@ -194,7 +194,7 @@
       "pricing": {
         "currency": "USD",
         "amount": null,
-        "status": "quote_required_not_offered"
+        "status": "quote_required_open_for_inquiry"
       },
       "supported_languages": [
         "English",
@@ -216,7 +216,7 @@
       "pricing": {
         "currency": "USD",
         "amount": null,
-        "status": "quote_required_not_offered"
+        "status": "quote_required_open_for_inquiry"
       },
       "supported_languages": [
         "English",
