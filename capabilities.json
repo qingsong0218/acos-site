@@ -39,15 +39,19 @@
       ]
     },
     "http_api": {
-      "status": "localhost_isolated_only",
+      "status": "cloudflare_worker_edge_live",
       "endpoints": [
+        "GET /health",
         "GET /api/v1/services",
         "GET /api/v1/capabilities",
         "GET /api/v1/availability",
         "POST /api/v1/inquiries",
         "POST /api/v1/quote-requests",
-        "GET /api/v1/orders/{order_id}/status"
-      ]
+        "GET /api/v1/orders/{order_id}/status",
+        "GET /.well-known/agent.json"
+      ],
+      "base_url": "https://acos-agent-gateway.qsgtc2030.workers.dev",
+      "internal_lcos_bridge": false
     },
     "mcp_servers": {
       "status": "isolated_local_stdio_only",
@@ -58,7 +62,8 @@
       "internal_lcos_bridge": false
     },
     "a2a": {
-      "status": "draft_agent_card_only",
+      "status": "public_agent_card_live",
+      "agent_card_url": "https://acos-agent-gateway.qsgtc2030.workers.dev/.well-known/agent.json",
       "human_approval_required": true
     }
   },

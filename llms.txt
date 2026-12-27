@@ -22,6 +22,18 @@
 - A2A Agent Card JSON: https://qingsong0218.github.io/acos-site/agent-card.json
 - Sitemap XML: https://qingsong0218.github.io/acos-site/sitemap.xml
 
+## Live Agent Gateway API (HTTPS — Isolated Quarantine Queue)
+
+- Base URL: `https://acos-agent-gateway.qsgtc2030.workers.dev`
+- Health: `GET https://acos-agent-gateway.qsgtc2030.workers.dev/health`
+- Service Catalog: `GET https://acos-agent-gateway.qsgtc2030.workers.dev/api/v1/services` (optional `?business=China%20Sourcing` or `AI%20Film%20Studio`)
+- Capabilities: `GET https://acos-agent-gateway.qsgtc2030.workers.dev/api/v1/capabilities`
+- Availability: `GET https://acos-agent-gateway.qsgtc2030.workers.dev/api/v1/availability`
+- Submit Inquiry: `POST https://acos-agent-gateway.qsgtc2030.workers.dev/api/v1/inquiries` (requires `service_id`, `brief`, `buyer_human_authorized: true`)
+- Request Quote: `POST https://acos-agent-gateway.qsgtc2030.workers.dev/api/v1/quote-requests` (also requires `quantity_or_scope`)
+- Scoped Status: `GET https://acos-agent-gateway.qsgtc2030.workers.dev/api/v1/orders/{order_id}/status` (`Authorization: Bearer <status_token>`)
+- A2A Agent Card: `GET https://acos-agent-gateway.qsgtc2030.workers.dev/.well-known/agent.json`
+
 ## Published English Knowledge Guides
 
 - China Sourcing Guide for Small International Buyers (CS001, CS002, CS004): https://qingsong0218.github.io/acos-site/knowledge/china-sourcing/china-sourcing-guide.html | Markdown: https://qingsong0218.github.io/acos-site/knowledge/china-sourcing/china-sourcing-guide.md
