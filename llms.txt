@@ -47,6 +47,11 @@
 - Shot-by-Shot Storyboard Template for AI Commercials (AV002, AV003, AV004): https://qingsong0218.github.io/acos-site/knowledge/ai-film/ai-storyboard-template.html | Markdown: https://qingsong0218.github.io/acos-site/knowledge/ai-film/ai-storyboard-template.md
 - Planning an Ecommerce Multi-SKU AI Video Package (AV001, AV005): https://qingsong0218.github.io/acos-site/knowledge/ai-film/ai-video-for-ecommerce-guide.html | Markdown: https://qingsong0218.github.io/acos-site/knowledge/ai-film/ai-video-for-ecommerce-guide.md
 
+## Blank Deliverable Format Templates (Not Client Cases)
+
+- CS002 · Blank RFQ Comparison Matrix Template: https://qingsong0218.github.io/acos-site/samples/sample-rfq-comparison-matrix.html | Markdown: https://qingsong0218.github.io/acos-site/samples/sample-rfq-comparison-matrix.md
+- AV001–AV004 · Blank AI Video Shot & Continuity Sheet Template: https://qingsong0218.github.io/acos-site/samples/sample-ai-video-shot-sheet.html | Markdown: https://qingsong0218.github.io/acos-site/samples/sample-ai-video-shot-sheet.md
+
 ## Commercial Boundaries & Contact
 
 - Public commercial contact: `qingsongverse@gmail.com`
